@@ -84,6 +84,7 @@ Whenever changes are pushed to the GitHub repository, Jenkins can be used to bui
 - Checked the application on the EC2 server.
 - Confirmed that the deployment process was working.
 
-
+## Output
+![](Screenshot%202026-08-15%20173813.png)
 
 
