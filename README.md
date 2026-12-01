@@ -1,195 +1,89 @@
-# 🛒 Blinkit Clone AWS
+# 🚀 Node.js Application Deployment Using Jenkins CI/CD
 
-<div align="center">
+## 📌 Project Overview
 
-![AWS](https://img.shields.io/badge/AWS-EC2-orange?style=for-the-badge\&logo=amazonaws)
-![Node.js](https://img.shields.io/badge/Node.js-Backend-green?style=for-the-badge\&logo=node.js)
-![Express](https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge\&logo=express)
+This project demonstrates the automation of a Node.js application deployment using Jenkins CI/CD Pipeline on AWS EC2.
 
-### 🚀 Blinkit Clone Backend Deployment on AWS EC2
+The main objective is to automate the application build and deployment process using Jenkins, GitHub, and AWS EC2.
 
-*Built using Node.js, Express.js, Linux, and AWS Cloud*
+Whenever changes are pushed to the GitHub repository, Jenkins can be used to build and deploy the application automatically.
 
-</div>
+## 🎯 Project Objectives
 
----
+- Automate application deployment using Jenkins.
+- Integrate GitHub with Jenkins.
+- Configure CI/CD Pipeline.
+- Deploy a Node.js application on AWS EC2.
+- Understand DevOps practices and automation.
+- Reduce manual deployment efforts.
 
-# 📌 Project Overview
+## 🛠️ Technologies Used
 
-This project is a backend clone of Blinkit that demonstrates:
+| Technology | Purpose |
+|---|---|
+| AWS EC2 | Cloud server |
+| Linux | Server operating system |
+| Node.js | Application runtime |
+| Git | Version control |
+| GitHub | Source code repository |
+| Jenkins | CI/CD automation |
+| SSH | Secure server connection |
 
-* ☁️ AWS EC2 Deployment
-* 🐧 Linux Administration
-* 🟢 Node.js Application Hosting
-* 🚀 Express.js API Development
-* 🔧 Security Group Configuration
-* 📦 Package Management using npm
 
----
+## ⚙️ Implementation Steps
 
-# 🛠️ Technologies Used
+### 1️⃣ AWS EC2 Instance Setup
 
-| Technology      | Purpose             |
-| --------------- | ------------------- |
-| 🟢 Node.js      | Runtime Environment |
-| 🚀 Express.js   | Backend Framework   |
-| ☁️ AWS EC2      | Cloud Hosting       |
-| 🐧 Amazon Linux | Operating System    |
-| 🔧 Git          | Version Control     |
-| 📦 npm          | Package Management  |
+- Created an AWS EC2 instance.
+- Selected a Linux-based operating system.
+- Configured security group rules.
+- Connected to EC2 using SSH.
 
----
+### 2️⃣ Jenkins Installation
 
-# ☁️ AWS EC2 Setup
+- Installed Java as a Jenkins prerequisite.
+- Installed Jenkins on the EC2 instance.
+- Started and enabled the Jenkins service.
+- Accessed Jenkins through its web interface.
+- Completed the initial Jenkins configuration.
 
-## Step 1: Launch EC2 Instance
+### 3️⃣ Jenkins Configuration
 
-Create an EC2 instance with:
+- Installed the required Jenkins plugins.
+- Configured Jenkins tools.
+- Installed and configured the SSH Agent plugin.
+- Added SSH credentials for secure server communication.
 
-* Amazon Linux 2023
-* t3.micro (Free Tier Eligible)
-* Create or Select Key Pair
-* Configure Security Groups
+### 4️⃣ GitHub Integration
 
----
+- Created a GitHub repository.
+- Uploaded the Node.js application source code.
+- Connected the GitHub repository with Jenkins.
+- Configured repository access.
 
-# 🔒 Security Group Configuration
+### 5️⃣ CI/CD Pipeline Creation
 
-Allow the following inbound rules:
+- Created a new Jenkins Pipeline job.
+- Configured the GitHub repository.
+- Added the pipeline configuration.
+- Configured build and deployment stages.
+- Executed the pipeline.
 
-| Type       | Port | Purpose                 |
-| ---------- | ---- | ----------------------- |
-| SSH        | 22   | Connect to EC2 Instance |
-| HTTP       | 80   | Web Traffic             |
-| Custom TCP | 3000 | Node.js Application     |
+### 6️⃣ Application Deployment
 
+- Connected Jenkins with the AWS EC2 server.
+- Configured SSH-based deployment.
+- Transferred application files to the server.
+- Executed the required deployment commands.
+- Verified the application deployment.
 
+### 7️⃣ Deployment Verification
 
----
+- Checked Jenkins build status.
+- Verified deployment execution.
+- Checked the application on the EC2 server.
+- Confirmed that the deployment process was working.
 
-# 🔑 Login to EC2 Instance
 
-Open terminal and run:
-
-```bash
-ssh -i key.pem ec2-user@YOUR_PUBLIC_IP
-```
-
-
-
----
-
-# 📥 Update Server
-
-```bash
-sudo yum update -y
-```
-
----
-
-# 🟢 Install Node.js
-
-Check Node Version:
-
-```bash
-node -v
-```
-
-Check npm Version:
-
-```bash
-npm -v
-```
-
-If Node.js is not installed:
-
-```bash
-sudo yum install nodejs -y
-```
-
-Verify installation:
-
-```bash
-node -v
-npm -v
-```
-
----
-
-# 📂 Clone GitHub Repository
-
-```bash
-git clone https://github.com/yourusername/Blinkit-Clone-AWS.git
-```
-
-Move into project directory:
-
-```bash
-cd Blinkit-Clone-AWS
-```
-
----
-
-# 📦 Install Dependencies
-
-Install Express and other packages:
-
-```bash
-npm install
-```
-
-
----
-
-# 🚀 Start Application
-
-Run the server:
-
-```bash
-node server.js
-```
-
-
-
----
-
-# 🌐 Access Application
-
-Open browser:
-
-```text
-http://YOUR_PUBLIC_IP:3000
-```
-
-
-
----
-
-
-
-# 📈 Project Workflow
-
-```text
-GitHub Repository
-        │
-        ▼
-Clone to EC2
-        │
-        ▼
-npm install
-        │
-        ▼
-node server.js
-        │
-        ▼
-Port 3000 Open
-        │
-        ▼
-Access Through Browser
-```
-
-## Output
-
-![](./Screenshot%202026-08-15%20173813.png)
 
 
